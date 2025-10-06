@@ -2,7 +2,7 @@
 
 Website Buku Tamu sederhana berbasis **PHP & MySQL** yang memungkinkan pengunjung mengirimkan pesan, dan admin dapat mengelola pesan melalui halaman dashboard.
 
----
+---  
 
 ## ✨ Fitur
 
@@ -36,7 +36,8 @@ Untuk logout:
 ```
 
 ---
-
+## 🔗 Demo Website
+https://buku-tamu-php.free.nf/?i=1
 ## 🧱 Teknologi
 - PHP 8+
 - MySQL
